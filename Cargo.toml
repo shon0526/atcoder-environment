@@ -94,5 +94,11 @@ members = [
     "src/abc337",
     "src/abc336",
     "src/abc335",
+    "src/abc487",
+    "src/abc334",
+    "src/abc333",
+    "src/abc332",
+    "src/abc329",
+    "src/abc328",
 ]
 resolver = "2"
