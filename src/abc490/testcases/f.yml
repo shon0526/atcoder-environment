@@ -1,0 +1,33 @@
+---
+type: Batch
+timelimit: ~
+match: Lines
+
+cases:
+  - name: sample1
+    in: |
+      4 2
+      1 1 1 1
+      2 1 1 2
+    out: |
+      1
+  - name: sample2
+    in: |
+      6 2
+      1 2 3 4 5 6
+      1 2 3 4 5 7
+    out: |
+      -1
+  - name: sample3
+    in: |
+      6 4
+      6 3 7 1 2 2
+      5 1 4 8 8 7
+    out: |
+      9
+
+extend:
+  - type: Text
+    path: "./f"
+    in: /in/*.txt
+    out: /out/*.txt
