@@ -1,0 +1,27 @@
+---
+type: Batch
+timelimit: ~
+match: Lines
+
+cases:
+  - name: sample1
+    in: |
+      1500 300 2 3
+    out: |
+      3900
+  - name: sample2
+    in: |
+      2500 400 1 0
+    out: |
+      2500
+  - name: sample3
+    in: |
+      3000 250 4 10
+    out: |
+      14500
+
+extend:
+  - type: Text
+    path: "./a"
+    in: /in/*.txt
+    out: /out/*.txt
