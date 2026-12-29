@@ -268,6 +268,30 @@
       "}"
     ]
   },
+  "chmax": {
+    "prefix": "chmax",
+    "body": [
+      "macro_rules! chmax {",
+      "    (\\$ var : expr , \\$ val : expr ) => {",
+      "        if \\$var < \\$val {",
+      "            \\$var = \\$val",
+      "        }",
+      "    };",
+      "}"
+    ]
+  },
+  "chmin": {
+    "prefix": "chmin",
+    "body": [
+      "macro_rules! chmin {",
+      "    (\\$ var : expr , \\$ val : expr ) => {",
+      "        if \\$var > \\$val {",
+      "            \\$var = \\$val",
+      "        }",
+      "    };",
+      "}"
+    ]
+  },
   "define_queries": {
     "prefix": "define_queries",
     "body": [

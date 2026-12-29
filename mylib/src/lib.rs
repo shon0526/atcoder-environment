@@ -1,6 +1,7 @@
 pub mod dijkstra;
 pub mod grid;
 pub mod interval_set;
+pub mod macros;
 pub mod math;
 pub mod multiset;
 pub mod queries;
