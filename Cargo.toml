@@ -100,5 +100,7 @@ members = [
     "src/abc332",
     "src/abc329",
     "src/abc328",
+    "src/abc490",
+    "src/dp",
 ]
 resolver = "2"
